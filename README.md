@@ -60,9 +60,9 @@ Data awal berasal dari `data/lowongan.json`. Penambahan dan penghapusan data pad
 ## Screenshot
 Simpan screenshot tampilan website ke folder `screenshots/`, lalu tambahkan gambar di sini, contoh:
 ```md
-(assets/halaman utama.jpg)
-(assets/daftar lowongan kerja.jpg)
-(assets/formulir pendaftaran.jpg)
+(assets/halaman-utama.jpg)
+(assets/daftar-lowongan-kerja.jpg)
+(assets/formulir-pendaftaran.jpg)
 ```
 
 ## Video Tutorial
