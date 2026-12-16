@@ -60,13 +60,13 @@ Data awal berasal dari `data/lowongan.json`. Penambahan dan penghapusan data pad
 ## Screenshot
 Simpan screenshot tampilan website ke folder `screenshots/`, lalu tambahkan gambar di sini, contoh:
 ```md
-![Tampilan halaman utama](assets/halaman utama.jpg)
-![Tampilan daftar lowongan](assets/daftar lowongan kerja.jpg)
-![Tampilan formulir](assets/formulir pendaftaran.jpg)
+(assets/halaman utama.jpg)
+(assets/daftar lowongan kerja.jpg)
+(assets/formulir pendaftaran.jpg)
 ```
 
 ## Video Tutorial
-- Tautan video: **[Tempel tautan Google Drive / YouTube Unlisted di sini]**
+- Tautan video: https://drive.google.com/file/d/1XubUGCreQCtU0HWKah135VjhZpF8oMBY/view?usp=sharing
 
 ## Rencana Penjelasan Video (±30 menit)
 1. Perkenalan, identitas, dan tujuan website (2 menit).
